@@ -6,6 +6,7 @@
 
 Plan is to provide smooth and user friendly experience for apex code scanning. 
 
-### Details
-#### [List of Features](https://github.com/shreyas-girjapure/ApexPMDWeb/wiki/Feature-List)
-#### [API Endpoints](https://github.com/shreyas-girjapure/ApexPMDWeb/wiki/API-Endpoints)
+### More Information🧾
+- [List of Features](https://github.com/shreyas-girjapure/ApexPMDWeb/wiki/Feature-List)
+
+- [API Endpoints](https://github.com/shreyas-girjapure/ApexPMDWeb/wiki/API-Endpoints)
