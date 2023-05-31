@@ -4,5 +4,5 @@
 1. `/generate-report`
 1. `/download-report`
 
-##### `POST` methods / endpoints
+#### `POST` methods / endpoints
 1. `/upload-file`
