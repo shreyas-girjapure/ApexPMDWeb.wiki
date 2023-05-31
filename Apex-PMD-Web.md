@@ -1,8 +1,7 @@
 Apex code scanner cli on cloud 🚀
 
 Problem statement : 
+Apex PMD and CLIs are available for code scanning and requires some configuration.
+PMD and CLIs can scan local code and CI/CD integrated code.
 
-APEX PMD and cli scanners are available to integrate in CI/CDs and local dev.
-There is no provision to do so on cloud.
-
-    
+Plan is to provide smooth and user friendly experience for apex code scanning. 
